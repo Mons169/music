@@ -1,6 +1,30 @@
 {
     "tracks": [
         {
+            "artist": "Jealous",
+            "cover": "",
+            "file": "Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3",
+            "title": "9mice, ЕГОР КРИД, тёмный принц, madk1d"
+        },
+        {
+            "artist": "ДИНАСТИЯ",
+            "cover": "",
+            "file": "%D0%94%D0%98%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%AF%20-%20VILLIAN%2C%20madk1d.mp3",
+            "title": "VILLIAN, madk1d"
+        },
+        {
+            "artist": "летник",
+            "cover": "",
+            "file": "%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%BA%20-%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3",
+            "title": "тёмный принц, madk1d"
+        },
+        {
+            "artist": "Твои формы",
+            "cover": "",
+            "file": "%D0%A2%D0%B2%D0%BE%D0%B8%20%D1%84%D0%BE%D1%80%D0%BC%D1%8B%20-%20%D0%AE%D0%BF%D0%B8%2C%20madk1d.mp3",
+            "title": "Юпи, madk1d"
+        },
+        {
             "artist": "8 миля",
             "cover": "",
             "file": "8%20%D0%BC%D0%B8%D0%BB%D1%8F%20-%20madk1d%2C%20VILLIAN.mp3",
