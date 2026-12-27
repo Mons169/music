@@ -1,6 +1,96 @@
 {
     "tracks": [
         {
+            "artist": "9mice",
+            "cover": "",
+            "file": "9mice%20-%20Smokey%20Eyes.mp3",
+            "title": "Smokey Eyes"
+        },
+        {
+            "artist": "9mice",
+            "cover": "",
+            "file": "9mice%20-%20your%20love.mp3",
+            "title": "your love"
+        },
+        {
+            "artist": "GENER8ION, Yung Lean",
+            "cover": "",
+            "file": "GENER8ION%2C%20Yung%20Lean%20-%20STORM%20II.mp3",
+            "title": "STORM II"
+        },
+        {
+            "artist": "GONE.Fludd, ЛСП",
+            "cover": "",
+            "file": "GONE.Fludd%2C%20%D0%9B%D0%A1%D0%9F%20-%20%D0%A3%D1%82%D0%B8-%D0%9F%D1%83%D1%82%D0%B8.mp3",
+            "title": "Ути-Пути"
+        },
+        {
+            "artist": "GoshaRarri",
+            "cover": "",
+            "file": "GoshaRarri%20-%20Money%20from%20heaven.mp3",
+            "title": "Money from heaven"
+        },
+        {
+            "artist": "madk1d",
+            "cover": "",
+            "file": "madk1d%20-%20%D1%81%D0%B4%D0%B2%D0%B3.mp3",
+            "title": "сдвг"
+        },
+        {
+            "artist": "madk1d",
+            "cover": "",
+            "file": "madk1d%20-%20%D1%82%D0%B0%D0%BA%20%D0%BF%D0%BE___.mp3",
+            "title": "так по___"
+        },
+        {
+            "artist": "qwazimma",
+            "cover": "",
+            "file": "qwazimma%20-%20%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC%D1%83.mp3",
+            "title": "письмо подданному"
+        },
+        {
+            "artist": "TRAVIS SCOTT",
+            "cover": "",
+            "file": "TRAVIS%20SCOTT%20-%20BURN%20THIS%20SHIT%20DOWN%20%28Official%20GTA%206%20Soundtrack%29.mp3",
+            "title": "BURN THIS SHIT DOWN (Official GTA 6 Soundtrack)"
+        },
+        {
+            "artist": "VILLIAN",
+            "cover": "",
+            "file": "VILLIAN%20-%20%D0%A1%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D0%BE%20%D0%9D%D0%B0%D1%81%D1%82%D1%83%D0%BF%D0%B8%D0%BB%20%D0%9D%D0%B0%20%D0%A8%D0%BF%D1%80%D0%B8%D1%86.mp3",
+            "title": "Случайно Наступил На Шприц"
+        },
+        {
+            "artist": "тёмный принц",
+            "cover": "",
+            "file": "%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%20-%20%D0%B2%D0%BA%D0%BB%D1%83%D0%B1%D0%B5.mp3",
+            "title": "вклубе"
+        },
+        {
+            "artist": "темный принц",
+            "cover": "",
+            "file": "%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%20-%20%D0%B3%D0%BD%D0%BE%D0%B9.mp3",
+            "title": "гной"
+        },
+        {
+            "artist": "тёмный принц",
+            "cover": "",
+            "file": "%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%20-%20%D1%86%D0%B2%D0%B5%D1%82%D1%8B.mp3",
+            "title": "цветы"
+        },
+        {
+            "artist": "тёмный принц, ashleyrossmith",
+            "cover": "",
+            "file": "%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20ashleyrossmith%20-%20%D1%81%D0%B2%D0%B0%D0%BB%D0%BA%D0%B0.mp3",
+            "title": "свалка"
+        },
+        {
+            "artist": "тёмный принц, VILLIAN",
+            "cover": "",
+            "file": "%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20VILLIAN%20-%20%D1%82%D0%B0%D0%BD%D1%86%D1%83%D0%B9.mp3",
+            "title": "танцуй"
+        },
+        {
             "artist": "Jealous",
             "cover": "",
             "file": "Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3",
